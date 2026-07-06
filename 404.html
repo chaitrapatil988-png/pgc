@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Not Found | Stackly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 1)), url('images/home_bg_new.webp');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: var(--font-sans);
+      overflow-x: hidden;
+    }
+    .error-container {
+      padding: 2rem;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+    .error-panel {
+      max-width: 550px;
+      width: 100%;
+      padding: 4rem 2.5rem;
+      border-radius: 32px;
+      box-shadow: var(--glass-shadow);
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: transform 0.3s ease;
+    }
+    .error-panel:hover {
+      transform: translateY(-5px);
+    }
+    .button-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    @media (max-width: 480px) {
+      .button-group {
+        flex-direction: column;
+      }
+    }
+    .btn-back {
+      padding: 0.85rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: transparent;
+      color: white;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .btn-back:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-2px);
+    }
+    .btn-home {
+      padding: 0.85rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      background: var(--primary);
+      color: white;
+      border: none;
+    }
+    .btn-home:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-panel" data-anim="fade-up">
+      <span style="font-size: 5.5rem; display: block; margin-bottom: 1.5rem; filter: drop-shadow(0 0 20px rgba(79, 70, 229, 0.4));">🚧</span>
+      <h1 class="text-gradient" style="font-size: 2.75rem; margin-bottom: 1rem; font-weight: 800; letter-spacing: -0.5px;">Under Maintenance</h1>
+      <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 2rem; font-size: 1.05rem;">The application download package or documentation file you requested is currently undergoing scheduled deployment. Please check back shortly.</p>
+      <div class="button-group">
+        <a href="#" onclick="history.back(); return false;" class="btn-back">Go Back</a>
+        <a href="index.html" class="btn-home">Go Back Home</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
